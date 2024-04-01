@@ -3,3 +3,5 @@
 * [Чурилов Димитрий](https://github.com/MDx3R)
 * [Гребенников Илья](https://github.com/Malivartti)
 * [Мартынов Дмитрий](https://github.com/Hodorsun)
+### Ход работы
+* 01.05 Создание git-репозитория
