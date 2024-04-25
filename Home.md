@@ -15,6 +15,7 @@ Task manager – это удобное приложение для управл�
 ### Структура клиента
 ### Структура сервера
 ### Структура GIT
+[[https://github.com/Malivartti/task-manager/blob/docs/branches.png]]
 ## Команда:
 * [Чурилов Димитрий](https://github.com/MDx3R)
 * [Гребенников Илья](https://github.com/Malivartti)
