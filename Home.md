@@ -14,7 +14,8 @@ Task manager – это удобное приложение для управл�
 ## Документация
 ### Структура клиента
 ### Структура сервера
-https://github.com/Malivartti/task-manager/blob/docs/DiagramClasses.png
+### UML-Диаграмма классов сервера
+[[https://github.com/Malivartti/task-manager/blob/docs/DiagramClasses.png]]
 ### Структура GIT
 [[https://github.com/Malivartti/task-manager/blob/docs/branches.png]]
 ## Команда:
